@@ -3,7 +3,7 @@
 ## 📌 Project Overview
 This project is a simple full-stack web application that simulates agricultural IoT sensor data and displays real-time environmental conditions on a responsive dashboard.
 
-The system demonstrates the end-to-end data flow from simulated sensors to a backend server and finally to a visual frontend dashboard.
+The system demonstrates the end-to-end data flow from simulated sensors to a Node.js backend and finally to a visual React frontend dashboard.
 
 ---
 
@@ -13,20 +13,20 @@ The system demonstrates the end-to-end data flow from simulated sensors to a bac
 - Soil status indicator (Dry/Normal)
 - Last 10 sensor readings table
 - Live trend graph
-- REST API integration
+- REST API integration (POST /contact)
 - Responsive UI
 
 ---
 
 ## 🛠️ Technologies Used
 
-**Frontend**
+### Frontend
 - React.js
 - JavaScript
 - CSS
 - Recharts
 
-**Backend**
+### Backend
 - Node.js
 - Express.js
 - CORS
@@ -42,7 +42,7 @@ Simulated Sensor → React Frontend → POST /contact → Express Backend → JS
 
 ### 1️⃣ Clone repository
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/anmoljha-21/agri-iot-monitor.git
 cd agri-iot-monitor
 2️⃣ Run Backend
 cd backend
@@ -62,30 +62,17 @@ Frontend runs on:
 http://localhost:3000
 ✅ Assignment Requirements Covered
 
-Frontend + Backend separation
+✔ Frontend + Backend separation
 
-REST API implementation
+✔ REST API implementation
 
-IoT data simulation
+✔ IoT data simulation
 
-Responsive dashboard
+✔ Responsive dashboard
 
-Proper client–server communication
+✔ Proper client–server communication
 
+👨‍💻 Author
 
----
-
-# 🚀 STEP 4 — GitHub Push
-
-From project root run:
-
-```bash
-git init
-git add .
-git commit -m "Initial commit: Agri IoT monitoring app"
-
-Then create repo on GitHub and run:
-
-git branch -M main
-git remote add origin https://github.com/anmoljha-21/agri-iot-monitor
-git push -u origin main
+Anmol Jha
+GitHub: https://github.com/anmoljha-21/agri-iot-monitor
