@@ -13,7 +13,7 @@ app.get("/", (req, res) => {
   res.send("Backend is running");
 });
 
-// REQUIRED endpoint from assignment
+// endpoint from assignment
 app.post("/contact", (req, res) => {
   if (!req.body) {
     return res.status(400).json({
